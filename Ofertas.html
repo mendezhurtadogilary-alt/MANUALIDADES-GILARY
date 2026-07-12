@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <header>
+
+    <div class="logo">
+        🎨 Arte & Manualidades
+    </div>
+        <nav>
+        <ul>
+            <li><a href="Inicio.html">Inicio</a></li>
+            <li><a href="Productos.html">Productos</a></li>
+            <li><a href="Ofertas.html">Ofertas</a></li>
+            <li><a href="Contactos.html">Contacto</a></li>
+        </ul>
+        <header>
+    <h1>🔥 Ofertas Especiales</h1>
+    <p>Aprovecha nuestros descuentos en materiales de manualidades.</p>
+</header>
+
+
+<section class="ofertas">
+
+
+    <div class="producto">
+
+        <span class="descuento">-30%</span>
+
+        <img src="m1.png">
+
+        <h2>Set de Pinturas</h2>
+
+        <p>
+            Pack de pinturas acrílicas de varios colores
+            para tus creaciones.
+        </p>
+
+        <h4>S/ 30.00</h4>
+
+        <h3>S/ 21.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+
+    <div class="producto">
+
+        <span class="descuento">-25%</span>
+
+        <img src="m2.png">
+
+        <h2>Kit de Decoración</h2>
+
+        <p>
+            Accesorios para decorar tarjetas, regalos
+            y proyectos creativos.
+        </p>
+
+        <h4>S/ 40.00</h4>
+
+        <h3>S/ 30.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+
+    <div class="producto">
+
+        <span class="descuento">-40%</span>
+
+        <img src="m3.png">
+
+        <h2>Fomix de Colores</h2>
+
+        <p>
+            Láminas de fomix ideales para trabajos
+            escolares y decoraciones.
+        </p>
+
+        <h4>S/ 20.00</h4>
+
+        <h3>S/ 12.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+
+    <div class="producto">
+
+        <span class="descuento">-20%</span>
+
+        <img src="m4.png">
+
+        <h2>Herramientas Creativas</h2>
+
+        <p>
+            Tijeras, reglas y accesorios para
+            manualidades profesionales.
+        </p>
+
+        <h4>S/ 50.00</h4>
+
+        <h3>S/ 40.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+
+</section>
+
+
+<footer>
+    <p>
+        © 2026 Arte & Manualidades | Ofertas por tiempo limitado.
+    </p>
+</footer>
+
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+    background:#f7f7f7;
+}
+
+
+header{
+
+    background:#e91e63;
+    color:white;
+    text-align:center;
+    padding:30px;
+
+}
+
+
+header p{
+    margin-top:10px;
+}
+
+
+
+.ofertas{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    padding:40px;
+
+}
+
+
+
+.producto{
+
+    background:white;
+
+    padding:20px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    position:relative;
+
+    box-shadow:
+    0 5px 12px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+
+
+.producto:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+.producto img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+
+
+.descuento{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:red;
+
+    color:white;
+
+    padding:8px 12px;
+
+    border-radius:5px;
+
+    font-weight:bold;
+
+}
+
+
+
+.producto h2{
+
+    color:#6a1b9a;
+
+    margin:15px;
+
+}
+
+
+
+.producto p{
+
+    color:#555;
+
+}
+
+
+
+.producto h4{
+
+    color:gray;
+
+    text-decoration:line-through;
+
+    font-size:18px;
+
+}
+
+
+
+.producto h3{
+
+    color:#e91e63;
+
+    font-size:24px;
+
+    margin:10px;
+
+}
+
+
+
+button{
+
+    background:#6a1b9a;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+
+button:hover{
+
+    background:#ff9800;
+
+}
+
+
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+</style>
+</body>
+</html>

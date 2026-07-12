@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <header>
+
+    <div class="logo">
+        🎨 Arte & Manualidades
+    </div>
+     <nav>
+        <ul>
+            <li><a href="Inicio.html">Inicio</a></li>
+            <li><a href="Productos.html">Productos</a></li>
+            <li><a href="Ofertas.html">Ofertas</a></li>
+            <li><a href="Contactos.html">Contacto</a></li>
+        </ul>
+        <header>
+    <h1>🎨 Productos de Manualidades</h1>
+    <p>Encuentra todo lo necesario para crear tus mejores diseños.</p>
+</header>
+
+
+<section class="productos">
+
+    <div class="producto">
+
+        <img src="i1.png">
+
+        <h2>Pinturas Acrílicas</h2>
+
+        <p>
+            Pinturas de varios colores ideales para decorar madera,
+            cartón, tela y más.
+        </p>
+
+        <h3>S/ 15.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+    <div class="producto">
+
+        <img src="i2.png">
+
+        <h2>Kit de Decoración</h2>
+
+        <p>
+            Incluye cintas, figuras, pegatinas y accesorios
+            para tus proyectos creativos.
+        </p>
+
+        <h3>S/ 25.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+    <div class="producto">
+
+        <img src="i3.png">
+
+        <h2>Fomix y Cartulinas</h2>
+
+        <p>
+            Materiales de diferentes colores para trabajos
+            escolares y diseños personalizados.
+        </p>
+
+        <h3>S/ 10.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+    <div class="producto">
+
+        <img src="i4.png">
+
+        <h2>Tijeras Creativas</h2>
+
+        <p>
+            Herramientas especiales para cortes decorativos
+            y trabajos de precisión.
+        </p>
+
+        <h3>S/ 18.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+    <div class="producto">
+
+        <img src="i5.png">
+
+        <h2>Hilos y Telas</h2>
+
+        <p>
+            Material perfecto para costura, bordados
+            y manualidades textiles.
+        </p>
+
+        <h3>S/ 30.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+    <div class="producto">
+
+        <img src="i6.png">
+
+        <h2>Pegamento Artesanal</h2>
+
+        <p>
+            Pegamento resistente para papel, madera,
+            tela y decoración.
+        </p>
+
+        <h3>S/ 8.00</h3>
+
+        <button>🛒 Comprar</button>
+
+    </div>
+
+
+</section>
+
+
+<footer>
+    <p>
+        © 2026 Arte & Manualidades | Todos los derechos reservados.
+    </p>
+</footer>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+    background:#f7f7f7;
+}
+
+
+header{
+
+    background:#6a1b9a;
+    color:white;
+    text-align:center;
+    padding:30px;
+
+}
+
+
+header p{
+    margin-top:10px;
+}
+
+
+.productos{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    padding:40px;
+
+}
+
+
+.producto{
+
+    background:white;
+
+    padding:20px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    box-shadow:
+    0 5px 12px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+
+.producto:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.producto img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+
+.producto h2{
+
+    color:#6a1b9a;
+
+    margin:15px;
+
+}
+
+
+.producto p{
+
+    color:#555;
+
+    line-height:1.5;
+
+}
+
+
+.producto h3{
+
+    color:#e91e63;
+
+    font-size:22px;
+
+    margin:15px;
+
+}
+
+
+button{
+
+    background:#6a1b9a;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+button:hover{
+
+    background:#ff9800;
+
+}
+
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+</style>
+</body>
+</html>
